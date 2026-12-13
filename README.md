@@ -1,39 +1,30 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=2400&pause=800&color=38BDF8&center=true&vCenter=true&width=780&lines=Alparslan+Myradow;Fullstack+Developer+%26+3D+Web;JavaScript+%2B+TypeScript+%2B+React;Blender+3D+%26+Virtual+Chemistry+Lab" alt="Alparslan Myradow Typing Animation" />
+# Alparslan Myradow
 
-### `Fullstack Developer • 3D & Interactive Web • JavaScript & TypeScript • React • Open Source`
+**Frontend & Web Developer • JavaScript & TypeScript • React • Open Source**
 
-<a href="https://pp2561291-oss.github.io/alparslan-portfoli/">
-  <img src="https://img.shields.io/badge/3D%20PORTFOLIO-LIVE%20DEMO-050811?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="3D Portfolio" />
-</a>
-<a href="https://github.com/pp2561291-oss">
-  <img src="https://img.shields.io/badge/GITHUB-pp2561291--oss-050811?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub" />
-</a>
-<a href="mailto:pp2561291@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-pp2561291%40gmail.com-050811?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
-</a>
+[![3D Portfolio](https://img.shields.io/badge/3D_Portfolio-Live_Demo-00b894?style=for-the-badge)](https://pp2561291-oss.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-pp2561291--oss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pp2561291-oss)
+[![Email](https://img.shields.io/badge/Email-pp2561291%40gmail.com-0984e3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pp2561291@gmail.com)
 
 </div>
 
 ---
 
-<details open>
-<summary><h2>⚡ Fullstack &amp; About Me — Men barada</h2></summary>
+## Men barada — About Me
 
-* **Fullstack &amp; Frontend Craft:** Building complete web applications, responsive layouts, interactive logic, and data/admin flows using **HTML5**, **CSS3**, **Tailwind CSS**, **JavaScript**, **TypeScript**, and **React**.
-* **3D Web &amp; Blender Modeling:** Creating 3D character and robot models in **Blender** alongside interactive 3D motion effects on the web.
-* **Educational &amp; Creative Systems:** Collaborating on an interactive **Virtual Chemistry Lab** for schools and designing the **My AI Robot** interactive companion concept with a focus on internal design.
-* **Consistent Execution:** Maintaining daily GitHub commits, resolving HTML/CSS open-source issues, merging pull requests, and shipping working builds step by step.
-
-</details>
+* **Web & Frontend:** HTML5, CSS3, Tailwind CSS, JavaScript, TypeScript we React ulanyp, adaptiw we interaktiw web programmalary ýasaýaryn.
+* **3D & Dizaýn:** Blender-de 3D robot modellerini we içki gurluşyna üns berilýän **My AI Robot** interaktiw konseptini döredýärin.
+* **Ýerli we Okuw Taslamalary:** Mekdepler üçin **Virtual Chemistry Lab**, şeýle hem ýerli mugallymlar we hyzmatlar üçin tertipnama we ýazylmak web saýtlaryny gurýaryn.
+* **Open Source:** GitHub-da açyk kodly taslamalara goşant goşup, meseleleri çözýärin we yzygiderli *commit* / *pull request* iberýärin.
 
 ---
 
-<details open>
-<summary><h2>🚀 Featured Projects — Taslamalar</h2></summary>
+## Saýlanan Taslamalar — Featured Projects
 
-| Project | What It Does | Stack |
+| Taslama | Näme edýär? | Tehnologiýalar |
 | :--- | :--- | :--- |
-| **3D Developer Portfolio** | Interactive 3D-animated personal portfolio with bilingual TM/EN toggle on GitHub Pages | HTML5, CSS3, JavaScript |
-| **Virtual Chemistry Lab** | Interactive virtual chemistry lab and reaction
+| **3D Developer Portfolio** | Türkmen we iňlis dilli interaktiw 3D portfolio saýty | HTML5, CSS3, JavaScript |
+| **Virtual Chemistry Lab** | Mekdepler üçin interaktiw wirtual himiýa laboratoriýasy | HTML5, CSS3, JavaScript |
+| **Ejegul Teachers & Sohbet Barbers** | Sapak tertibnamasy we dellalhana ýazylmak web programmalary | React, TypeScript, Tailwind CSS |
