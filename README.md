@@ -4,7 +4,7 @@
 
 **Frontend & Web Developer • JavaScript & TypeScript • 3D Modeling & Game Design • Open Source**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-PP2561291--OSS.GITHUB.IO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://pp2561291-oss.github.io/alparslan-portfolio/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-PP2561291--OSS.GITHUB.IO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://pp2561291-oss.github.io/alpy-portfolio/)
 [![GitHub](https://img.shields.io/badge/GITHUB-PP2561291--OSS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pp2561291-oss)
 [![Email](https://img.shields.io/badge/EMAIL-PP2561291%40GMAIL.COM-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pp2561291@gmail.com)
 
@@ -49,7 +49,7 @@
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[3D Portfolio](https://pp2561291-oss.github.io/alparslan-portfolio/)** | Interactive personal developer portfolio and showcase | HTML5 • CSS3 • Tailwind CSS • TypeScript / JavaScript |
+| **[3D Portfolio](https://pp2561291-oss.github.io/alpy-portfolio/)** | Interactive personal developer portfolio and showcase | HTML5 • CSS3 • Tailwind CSS • TypeScript / JavaScript |
 | **Virtual Chemistry Lab** | Interactive virtual chemistry lab and chemical experiment simulator | JavaScript • HTML5 • CSS3 |
 | **My AI Robot Concept** | Interactive robot companion concept with attention to internal design | 3D Design • Interactive Concept |
 
@@ -74,10 +74,10 @@
 
 [![GitHub](https://img.shields.io/badge/GITHUB-pp2561291--oss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pp2561291-oss)
 [![Email](https://img.shields.io/badge/EMAIL-pp2561291%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pp2561291@gmail.com)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Live%20Demo-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pp2561291-oss.github.io/alparslan-portfolio/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Live%20Demo-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pp2561291-oss.github.io/alpy-portfolio/)
 
 *Thanks for stopping by. Let's build something real.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
 
-</div>
+</div>****
