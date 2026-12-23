@@ -1,8 +1,63 @@
 import os, random, math
 
 U = "pp2561291-oss"
+EMAIL = "pp2561291@gmail.com"
+GITHUB_URL = f"https://github.com/{U}"
 C = ["#ff4d4d", "#ffd93d", "#4dd4ff", "#5dff7a"]
 os.makedirs("assets", exist_ok=True)
+
+LANGS_50 = [
+    ("tk", "Türkmençe", "Täze ýylyňyz gutly bolsun!"),
+    ("en", "English", "Happy New Year 2027!"),
+    ("ru", "Русский", "С Новым 2027 годом!"),
+    ("tr", "Türkçe", "Mutlu Yıllar 2027!"),
+    ("az", "Azərbaycan", "Yeni iliniz mübarək!"),
+    ("uz", "Oʻzbek", "Yangi yilingiz bilan!"),
+    ("kk", "Қазақша", "Жаңа жылыңызбен!"),
+    ("ky", "Кыргызча", "Жаңы жылыңыз менен!"),
+    ("de", "Deutsch", "Frohes neues Jahr 2027!"),
+    ("fr", "Français", "Bonne année 2027 !"),
+    ("es", "Español", "¡Feliz Año Nuevo 2027!"),
+    ("it", "Italiano", "Buon Anno 2027!"),
+    ("pt", "Português", "Feliz Ano Novo 2027!"),
+    ("nl", "Nederlands", "Gelukkig Nieuwjaar 2027!"),
+    ("pl", "Polski", "Szczęśliwego Nowego Roku 2027!"),
+    ("uk", "Українська", "З Новим 2027 роком!"),
+    ("be", "Беларуская", "З Новым 2027 годам!"),
+    ("cs", "Čeština", "Šťastný nový rok 2027!"),
+    ("sk", "Slovenčina", "Šťastný nový rok 2027!"),
+    ("ro", "Română", "La mulți ani 2027!"),
+    ("bg", "Български", "Честита Нова 2027 година!"),
+    ("sr", "Српски", "Срећна Нова 2027. година!"),
+    ("hr", "Hrvatski", "Sretna Nova 2027.!"),
+    ("sl", "Slovenščina", "Srečno novo leto 2027!"),
+    ("el", "Ελληνικά", "Καλή Χρονιά 2027!"),
+    ("hu", "Magyar", "Boldog új évet 2027!"),
+    ("fi", "Suomi", "Hyvää uutta vuotta 2027!"),
+    ("sv", "Svenska", "Gott nytt år 2027!"),
+    ("no", "Norsk", "Godt nytt år 2027!"),
+    ("da", "Dansk", "Godt nytår 2027!"),
+    ("is", "Íslenska", "Gleðilegt nýtt ár 2027!"),
+    ("et", "Eesti", "Head uut aastat 2027!"),
+    ("lv", "Latviešu", "Laimīgu Jauno 2027. gadu!"),
+    ("lt", "Lietuvių", "Laimingų 2027-ųjų metų!"),
+    ("ga", "Gaeilge", "Athbhliain faoi mhaise 2027!"),
+    ("cy", "Cymraeg", "Blwyddyn Newydd Dda 2027!"),
+    ("ca", "Català", "Feliç Any Nou 2027!"),
+    ("eu", "Euskara", "Urte berri on 2027!"),
+    ("gl", "Galego", "Feliz Ano Novo 2027!"),
+    ("ar", "العربية", "عام 2027 سعيد!"),
+    ("fa", "فارسی", "سال ۲۰۲۷ مبارک!"),
+    ("he", "עברית", "שנה טובה 2027!"),
+    ("hi", "हिन्दी", "नव वर्ष 2027 की शुभकामनाएं!"),
+    ("ur", "اردو", "نیا سال 2027 مبارک ہو!"),
+    ("bn", "বাংলা", "শুভ নববর্ষ ২০২৭!"),
+    ("ja", "日本語", "あけましておめでとうございます 2027!"),
+    ("ko", "한국어", "새해 복 많이 받으세요 2027!"),
+    ("zh", "中文", "2027新年快乐！"),
+    ("vi", "Tiếng Việt", "Chúc mừng năm mới 2027!"),
+    ("th", "ไทย", "สวัสดีปีใหม่ 2027!"),
+]
 
 def save(path, text):
     open(path, "w", encoding="utf-8", newline="\n").write(text)
@@ -56,15 +111,38 @@ def banner(name, h, title, sub=""):
 banner("header", 260, "Alparslan Myradow", "Fullstack &amp; React Native Developer · Täze ýylyňyz gutly bolsun!")
 
 sections = [
-    ("about", "🎅 Men barada", "- 🎄 **Ady:** Alparslan Myradow\n- ⭐ **Rol:** Fullstack & React Native Developer\n- ❄️ **Ýeri:** Türkmenistan\n- 🔔 **Diller:** Türkmen, Iňlis, Türk"),
+    ("about", "🎅 Men barada", "- 🎄 **Ady:** Alparslan Myradow\n- ⭐ **Rol:** Fullstack & React Native Developer\n- ❄️ **Ýeri:** Türkmenistan\n- 🔔 **Diller:** Türkmen, Iňlis, Rus, Türk"),
     ("stack", "🎁 Tehnologiýa steki", "![stack](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,supabase,sqlite,threejs,blender,git,github,vscode&perline=7)"),
     ("projects", "🦌 Görkezilen taslamalar", "- 🚗 Awtoulag satuw programmasy\n- 🧪 Wirtual himiýa laboratoriýasy\n- 🤖 Meniň AI Robom"),
     ("goals", "🎯 2027 maksatlary", "- [ ] Täze mobil programma\n- [ ] Açyk çeşmä goşant\n- [ ] Three.js ösdürmek"),
 ]
 
-readme = '<img src="assets/header.svg" width="100%">\n\n📧 pp2561291@gmail.com\n\n'
+langs_table = "| # | Code | Language | Greeting |\n|---:|:---:|---|---|\n"
+for idx, (code, lang, greeting) in enumerate(LANGS_50, 1):
+    langs_table += f"| {idx} | `{code}` | {lang} | {greeting} |\n"
+
+readme = (
+    '<img src="assets/header.svg" width="100%">\n\n'
+    f'<p align="center">\n'
+    f'<a href="{GITHUB_URL}"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>\n'
+    f'<a href="mailto:{EMAIL}"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>\n'
+    f'</p>\n\n'
+    '<details open>\n<summary><b>🇹🇲 Türkmençe (Esasy)</b></summary>\n\n'
+    '- **Ady:** Alparslan Myradow\n- **Rol:** Fullstack & React Native Developer\n- **Ýeri:** Türkmenistan\n- **Taslamalar:** Awtoulag satuw programmasy, Wirtual himiýa laboratoriýasy, Meniň AI Robom\n\n</details>\n\n'
+    '<details>\n<summary><b>🇬🇧 English (Primary)</b></summary>\n\n'
+    '- **Name:** Alparslan Myradow\n- **Role:** Fullstack & React Native Developer\n- **Location:** Turkmenistan\n- **Projects:** Car Sales App, Virtual Chemistry Lab, My AI Robot\n\n</details>\n\n'
+    '<details>\n<summary><b>🇷🇺 Русский (Основной)</b></summary>\n\n'
+    '- **Имя:** Алпарслан Мырадов\n- **Роль:** Fullstack и React Native разработчик\n- **Локация:** Туркменистан\n- **Проекты:** Приложение автопродаж, Виртуальная химическая лаборатория, Мой AI-робот\n\n</details>\n\n'
+)
+
 for name, title, body in sections:
     banner(name, 100, title)
     readme += f'<details>\n<summary><b>{title}</b></summary>\n\n<img src="assets/{name}.svg" width="100%">\n\n{body}\n\n</details>\n\n'
-readme += f'## 🐍 Täze ýyl ýylany\n\n<img src="https://raw.githubusercontent.com/{U}/{U}/output/snake.svg" width="100%">\n'
+
+readme += (
+    '<details>\n<summary><b>🌍 50 Languages Greeting</b></summary>\n\n'
+    f'{langs_table}\n</details>\n\n'
+    f'## 🐍 Täze ýyl ýylany\n\n'
+    f'<img src="https://raw.githubusercontent.com/{U}/{U}/output/snake.svg" width="100%">\n'
+)
 save("README.md", readme)
