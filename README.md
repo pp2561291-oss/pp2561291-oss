@@ -54,5 +54,5 @@
 </details>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:00d4ff,100:0d1117&height=115&section=footer&text=Happy%20New%20Year%202027&fontSize=24&fontColor=ffffff" width="100%" alt="Happy New Year 2027" />
+  <img src="./assets/ny2027.gif" width="100%" alt="Happy New Year 2027 Animation" />
 </div>
