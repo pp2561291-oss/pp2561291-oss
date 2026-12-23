@@ -1,7 +1,7 @@
 # Alparslan Myradow
-**Fullstack & React Native Developer** • JavaScript • TypeScript • React • 3D & AI Robot Concept
+**Fullstack & React Native Developer** • Happy New Year 2027 • JavaScript • TypeScript • React • 3D & AI Robot
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Demo-0ea5e9?style=for-the-badge)](https://pp2561291-oss.github.io/alparslan-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_3D-0ea5e9?style=for-the-badge)](https://pp2561291-oss.github.io/alparslan-portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-pp2561291--oss-111827?style=for-the-badge&logo=github)](https://github.com/pp2561291-oss)
 [![Email](https://img.shields.io/badge/Email-pp2561291%40gmail.com-1f2937?style=for-the-badge&logo=gmail)](mailto:pp2561291@gmail.com)
 
@@ -13,7 +13,7 @@
   - **Role:** Fullstack & React Native Developer
   - **Location:** Turkmenistan
   - **Languages:** Turkmen, English, Turkish
-  - **Focus:** Web apps, React Native mobile apps, interactive 3D & AI robot concepts, open-source contributions
+  - **Focus:** Fullstack web apps, React Native mobile apps, interactive 3D & AI robot concepts, open-source contributions
 </details>
 
 <details>
@@ -43,3 +43,16 @@
   - Profile: [github.com/pp2561291-oss](https://github.com/pp2561291-oss)
   - Focus: Pull requests, bug fixes, steady commits, and open-source collaboration
 </details>
+
+<details>
+  <summary><strong>New Year 2027 Goals</strong></summary>
+  <br/>
+
+  - Ship more fullstack & React Native releases
+  - Expand interactive 3D & AI robot experiments
+  - Keep consistent daily commits and open-source contributions
+</details>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:00d4ff,100:0d1117&height=115&section=footer&text=Happy%20New%20Year%202027&fontSize=24&fontColor=ffffff" width="100%" alt="Happy New Year 2027" />
+</div>
