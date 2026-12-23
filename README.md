@@ -6,49 +6,19 @@
 </p>
 
 <details open>
-<summary><b>🇹🇲 Türkmençe (Esasy)</b></summary>
+<summary><b>About Me</b></summary>
 
-- **Ady:** Alparslan Myradow
-- **Rol:** Fullstack & React Native Developer
-- **Ýeri:** Türkmenistan
-- **Taslamalar:** Awtoulag satuw programmasy, Wirtual himiýa laboratoriýasy, Meniň AI Robom
-
-</details>
-
-<details>
-<summary><b>🇬🇧 English (Primary)</b></summary>
+<img src="assets/about.svg" width="100%">
 
 - **Name:** Alparslan Myradow
 - **Role:** Fullstack & React Native Developer
 - **Location:** Turkmenistan
-- **Projects:** Car Sales App, Virtual Chemistry Lab, My AI Robot
+- **Languages:** English (Primary), Turkmen, Russian, Turkish
 
 </details>
 
 <details>
-<summary><b>🇷🇺 Русский (Основной)</b></summary>
-
-- **Имя:** Алпарслан Мырадов
-- **Роль:** Fullstack и React Native разработчик
-- **Локация:** Туркменистан
-- **Проекты:** Приложение автопродаж, Виртуальная химическая лаборатория, Мой AI-робот
-
-</details>
-
-<details>
-<summary><b>🎅 Men barada</b></summary>
-
-<img src="assets/about.svg" width="100%">
-
-- 🎄 **Ady:** Alparslan Myradow
-- ⭐ **Rol:** Fullstack & React Native Developer
-- ❄️ **Ýeri:** Türkmenistan
-- 🔔 **Diller:** Türkmen, Iňlis, Rus, Türk
-
-</details>
-
-<details>
-<summary><b>🎁 Tehnologiýa steki</b></summary>
+<summary><b>Tech Stack</b></summary>
 
 <img src="assets/stack.svg" width="100%">
 
@@ -57,85 +27,85 @@
 </details>
 
 <details>
-<summary><b>🦌 Görkezilen taslamalar</b></summary>
+<summary><b>Featured Projects</b></summary>
 
 <img src="assets/projects.svg" width="100%">
 
-- 🚗 Awtoulag satuw programmasy
-- 🧪 Wirtual himiýa laboratoriýasy
-- 🤖 Meniň AI Robom
+- Car Sales App (React Native, TypeScript, SQLite)
+- Virtual Chemistry Lab
+- My AI Robot (C#)
 
 </details>
 
 <details>
-<summary><b>🎯 2027 maksatlary</b></summary>
+<summary><b>2027 Goals</b></summary>
 
 <img src="assets/goals.svg" width="100%">
 
-- [ ] Täze mobil programma
-- [ ] Açyk çeşmä goşant
-- [ ] Three.js ösdürmek
+- [ ] Release a new mobile app
+- [ ] Contribute to open source
+- [ ] Level up Three.js
 
 </details>
 
 <details>
-<summary><b>🌍 50 Languages Greeting</b></summary>
+<summary><b>50 Languages Support</b></summary>
 
-| # | Code | Language | Greeting |
-|---:|:---:|---|---|
-| 1 | `tk` | Türkmençe | Täze ýylyňyz gutly bolsun! |
-| 2 | `en` | English | Happy New Year 2027! |
-| 3 | `ru` | Русский | С Новым 2027 годом! |
-| 4 | `tr` | Türkçe | Mutlu Yıllar 2027! |
-| 5 | `az` | Azərbaycan | Yeni iliniz mübarək! |
-| 6 | `uz` | Oʻzbek | Yangi yilingiz bilan! |
-| 7 | `kk` | Қазақша | Жаңа жылыңызбен! |
-| 8 | `ky` | Кыргызча | Жаңы жылыңыз менен! |
-| 9 | `de` | Deutsch | Frohes neues Jahr 2027! |
-| 10 | `fr` | Français | Bonne année 2027 ! |
-| 11 | `es` | Español | ¡Feliz Año Nuevo 2027! |
-| 12 | `it` | Italiano | Buon Anno 2027! |
-| 13 | `pt` | Português | Feliz Ano Novo 2027! |
-| 14 | `nl` | Nederlands | Gelukkig Nieuwjaar 2027! |
-| 15 | `pl` | Polski | Szczęśliwego Nowego Roku 2027! |
-| 16 | `uk` | Українська | З Новим 2027 роком! |
-| 17 | `be` | Беларуская | З Новым 2027 годам! |
-| 18 | `cs` | Čeština | Šťastný nový rok 2027! |
-| 19 | `sk` | Slovenčina | Šťastný nový rok 2027! |
-| 20 | `ro` | Română | La mulți ani 2027! |
-| 21 | `bg` | Български | Честита Нова 2027 година! |
-| 22 | `sr` | Српски | Срећна Нова 2027. година! |
-| 23 | `hr` | Hrvatski | Sretna Nova 2027.! |
-| 24 | `sl` | Slovenščina | Srečno novo leto 2027! |
-| 25 | `el` | Ελληνικά | Καλή Χρονιά 2027! |
-| 26 | `hu` | Magyar | Boldog új évet 2027! |
-| 27 | `fi` | Suomi | Hyvää uutta vuotta 2027! |
-| 28 | `sv` | Svenska | Gott nytt år 2027! |
-| 29 | `no` | Norsk | Godt nytt år 2027! |
-| 30 | `da` | Dansk | Godt nytår 2027! |
-| 31 | `is` | Íslenska | Gleðilegt nýtt ár 2027! |
-| 32 | `et` | Eesti | Head uut aastat 2027! |
-| 33 | `lv` | Latviešu | Laimīgu Jauno 2027. gadu! |
-| 34 | `lt` | Lietuvių | Laimingų 2027-ųjų metų! |
-| 35 | `ga` | Gaeilge | Athbhliain faoi mhaise 2027! |
-| 36 | `cy` | Cymraeg | Blwyddyn Newydd Dda 2027! |
-| 37 | `ca` | Català | Feliç Any Nou 2027! |
-| 38 | `eu` | Euskara | Urte berri on 2027! |
-| 39 | `gl` | Galego | Feliz Ano Novo 2027! |
-| 40 | `ar` | العربية | عام 2027 سعيد! |
-| 41 | `fa` | فارسی | سال ۲۰۲۷ مبارک! |
-| 42 | `he` | עברית | שנה טובה 2027! |
-| 43 | `hi` | हिन्दी | नव वर्ष 2027 की शुभकामनाएं! |
-| 44 | `ur` | اردو | نیا سال 2027 مبارک ہو! |
-| 45 | `bn` | বাংলা | শুভ নববর্ষ ২০২৭! |
-| 46 | `ja` | 日本語 | あけましておめでとうございます 2027! |
-| 47 | `ko` | 한국어 | 새해 복 많이 받으세요 2027! |
-| 48 | `zh` | 中文 | 2027新年快乐！ |
-| 49 | `vi` | Tiếng Việt | Chúc mừng năm mới 2027! |
-| 50 | `th` | ไทย | สวัสดีปีใหม่ 2027! |
+| # | Code | Language | Role | Greeting |
+|---:|:---:|---|---|---|
+| 1 | `en` | English | Fullstack & React Native Developer | Happy New Year 2027! |
+| 2 | `tk` | Turkmen | Fullstack & React Native Developer | Täze ýylyňyz gutly bolsun! |
+| 3 | `ru` | Russian | Fullstack & React Native Developer | С Новым 2027 годом! |
+| 4 | `tr` | Turkish | Fullstack & React Native Developer | Mutlu Yıllar 2027! |
+| 5 | `az` | Azerbaijani | Fullstack & React Native Developer | Yeni iliniz mübarək! |
+| 6 | `uz` | Uzbek | Fullstack & React Native Developer | Yangi yilingiz bilan! |
+| 7 | `kk` | Kazakh | Fullstack & React Native Developer | Жаңа жылыңызбен! |
+| 8 | `ky` | Kyrgyz | Fullstack & React Native Developer | Жаңы жылыңыз менен! |
+| 9 | `de` | German | Fullstack & React Native Developer | Frohes neues Jahr 2027! |
+| 10 | `fr` | French | Fullstack & React Native Developer | Bonne année 2027 ! |
+| 11 | `es` | Spanish | Fullstack & React Native Developer | ¡Feliz Año Nuevo 2027! |
+| 12 | `it` | Italian | Fullstack & React Native Developer | Buon Anno 2027! |
+| 13 | `pt` | Portuguese | Fullstack & React Native Developer | Feliz Ano Novo 2027! |
+| 14 | `nl` | Dutch | Fullstack & React Native Developer | Gelukkig Nieuwjaar 2027! |
+| 15 | `pl` | Polish | Fullstack & React Native Developer | Szczęśliwego Nowego Roku 2027! |
+| 16 | `uk` | Ukrainian | Fullstack & React Native Developer | З Новим 2027 роком! |
+| 17 | `be` | Belarusian | Fullstack & React Native Developer | З Новым 2027 годам! |
+| 18 | `cs` | Czech | Fullstack & React Native Developer | Šťastný nový rok 2027! |
+| 19 | `sk` | Slovak | Fullstack & React Native Developer | Šťastný nový rok 2027! |
+| 20 | `ro` | Romanian | Fullstack & React Native Developer | La mulți ani 2027! |
+| 21 | `bg` | Bulgarian | Fullstack & React Native Developer | Честита Нова 2027 година! |
+| 22 | `sr` | Serbian | Fullstack & React Native Developer | Срећна Нова 2027. година! |
+| 23 | `hr` | Croatian | Fullstack & React Native Developer | Sretna Nova 2027.! |
+| 24 | `sl` | Slovenian | Fullstack & React Native Developer | Srečno novo leto 2027! |
+| 25 | `el` | Greek | Fullstack & React Native Developer | Καλή Χρονιά 2027! |
+| 26 | `hu` | Hungarian | Fullstack & React Native Developer | Boldog új évet 2027! |
+| 27 | `fi` | Finnish | Fullstack & React Native Developer | Hyvää uutta vuotta 2027! |
+| 28 | `sv` | Swedish | Fullstack & React Native Developer | Gott nytt år 2027! |
+| 29 | `no` | Norwegian | Fullstack & React Native Developer | Godt nytt år 2027! |
+| 30 | `da` | Danish | Fullstack & React Native Developer | Godt nytår 2027! |
+| 31 | `is` | Icelandic | Fullstack & React Native Developer | Gleðilegt nýtt ár 2027! |
+| 32 | `et` | Estonian | Fullstack & React Native Developer | Head uut aastat 2027! |
+| 33 | `lv` | Latvian | Fullstack & React Native Developer | Laimīgu Jauno 2027. gadu! |
+| 34 | `lt` | Lithuanian | Fullstack & React Native Developer | Laimingų 2027-ųjų metų! |
+| 35 | `ga` | Irish | Fullstack & React Native Developer | Athbhliain faoi mhaise 2027! |
+| 36 | `cy` | Welsh | Fullstack & React Native Developer | Blwyddyn Newydd Dda 2027! |
+| 37 | `ca` | Catalan | Fullstack & React Native Developer | Feliç Any Nou 2027! |
+| 38 | `eu` | Basque | Fullstack & React Native Developer | Urte berri on 2027! |
+| 39 | `gl` | Galician | Fullstack & React Native Developer | Feliz Ano Novo 2027! |
+| 40 | `ar` | Arabic | Fullstack & React Native Developer | عام 2027 سعيد! |
+| 41 | `fa` | Persian | Fullstack & React Native Developer | سال ۲۰۲۷ مبارک! |
+| 42 | `he` | Hebrew | Fullstack & React Native Developer | שנה טובה 2027! |
+| 43 | `hi` | Hindi | Fullstack & React Native Developer | नव वर्ष 2027 की शुभकामनाएं! |
+| 44 | `ur` | Urdu | Fullstack & React Native Developer | نیا سال 2027 مبارک ہو! |
+| 45 | `bn` | Bengali | Fullstack & React Native Developer | শুভ নববর্ষ ২০২৭! |
+| 46 | `ja` | Japanese | Fullstack & React Native Developer | あけましておめでとうございます 2027! |
+| 47 | `ko` | Korean | Fullstack & React Native Developer | 새해 복 많이 받으세요 2027! |
+| 48 | `zh` | Chinese | Fullstack & React Native Developer | 2027新年快乐！ |
+| 49 | `vi` | Vietnamese | Fullstack & React Native Developer | Chúc mừng năm mới 2027! |
+| 50 | `th` | Thai | Fullstack & React Native Developer | สวัสดีปีใหม่ 2027! |
 
 </details>
 
-## 🐍 Täze ýyl ýylany
+## 🐍 New Year Snake
 
 <img src="https://raw.githubusercontent.com/pp2561291-oss/pp2561291-oss/output/snake.svg" width="100%">
