@@ -3,112 +3,49 @@
 # Alparslan Myradow (`Alpy`)
 ### Fullstack & Mobile Engineer · React Native · Python · 3D Web Systems
 
-*Shipping clean web platforms, cross-platform mobile apps, database-backed workflows, and interactive 3D interfaces.*
-
-[![Portfolio](https://img.shields.io/badge/Live%20Portfolio-GitHub%20Pages-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://pp2561291-oss.github.io/alpy-portfolio-py/)
-[![GitHub](https://img.shields.io/badge/GitHub-pp2561291--oss-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pp2561291-oss)
-[![Stack](https://img.shields.io/badge/Core-TS%20%7C%20React%20%7C%20RN%20%7C%20Python%20%7C%20Supabase-0f172a?style=for-the-badge)](#architecture--stack)
-[![i18n](https://img.shields.io/badge/i18n-TK%20%7C%20EN%20%7C%20RU%20%7C%20TR-1e293b?style=for-the-badge)](#multi-language-engineering)
-
-</div>
+*Designing and shipping production-minded web platforms, cross-platform mobile apps, database-driven workflows, Python build tools, and interactive 3D web experiences.*
 
 <br>
 
-## ⚡ Engineering Positioning
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-GitHub%20Pages-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pp2561291-oss.github.io/alpy-portfolio-py/)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-pp2561291--oss-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pp2561291-oss)
+[![Email](https://img.shields.io/badge/Email-pp2561291%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:pp2561291@gmail.com)
 
-- **Product & Systems Mindset:** End-to-end UI craft, predictable state, relational/cloud persistence, and pragmatic delivery.
-- **Multi-Surface Execution:** Web applications, Expo / React Native mobile builds, Python automation & builders, and browser 3D.
-- **Zero-Fluff Collaboration:** Clear milestones, reproducible commits, honest trade-offs, and fast iteration.
-
----
-
-## 🧩 Architecture & Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript` · `Python` · `HTML5` · `CSS3` |
-| **Frontend & Mobile** | `React` · `React Native` · `Expo (Expo Go)` · `Tailwind CSS` |
-| **Backend & Storage** | `Supabase` (Auth, Postgres, Realtime) · `SQLite` |
-| **3D & Graphics** | `Three.js` · `Blender` · `SVG` |
-| **Delivery & Tooling** | `Git` · `GitHub Actions` · `GitHub Pages` · `Vercel` · `Netlify` · `Windows CLI` |
-
----
-
-## 🚀 Flagship Builds & Repositories
-
-| Project | Stack | Highlights | Link |
-| :--- | :--- | :--- | :--- |
-| **alpy-portfolio-py** | `Python` · `HTML/CSS/JS` · `i18n` | Local Python builder & server (`portfolio.py`) + static `index.html` with `TK / EN / RU` | [Live](https://pp2561291-oss.github.io/alpy-portfolio-py/) |
-| **Sohbet Barbers** | `TypeScript` · `Tailwind` | Service catalog, queue flow, and mobile-first booking UX | [GitHub](https://github.com/pp2561291-oss) |
-| **Ejegul Teachers** | `React` · `TypeScript` | Course schedules and instructor management for Beginner & Elementary cohorts | [GitHub](https://github.com/pp2561291-oss) |
-| **Nazar Market** | `React` · `TS` · `Supabase` | Admin inventory controls, order tracking, and QR entry flow | [GitHub](https://github.com/pp2561291-oss) |
-| **Virtual Chemistry Lab** | `Web Simulation` | Interactive formulas and reaction visualizer for classroom workflows | [GitHub](https://github.com/pp2561291-oss) |
-| **3D Robot Companion** | `Blender` · `Three.js` · `GDD` | Stylized robot modeling, internal-architecture specs, and interactive web scenes | [GitHub](https://github.com/pp2561291-oss) |
-
-<details>
-<summary><b>Visual Modules (assets/)</b></summary>
-
-- <img src="assets/projects.svg" width="100%" alt="Projects overview" />
-- <img src="assets/goals.svg" width="100%" alt="Goals overview" />
-
-</details>
-
----
-
-## 🌐 Multi-Language Engineering
-
-Product copy, documentation, and technical communication across:
-
-`TK` Turkmen (Native) · `EN` English · `TR` Turkish · `RU` Russian
-
-<details>
-<summary><b>Extended Locale Matrix (50+ Languages)</b></summary>
-
-| # | Code | Language | Role | Greeting |
-|---:|:---:|:---|:---|:---|
-| 1 | `en` | English | Fullstack & React Native Developer | Happy New Year 2027! |
-| 2 | `tk` | Turkmen | Fullstack & React Native Developer | Täze ýylyňyz gutly bolsun! |
-| 3 | `ru` | Russian | Fullstack & React Native Developer | С Новым 2027 годом! |
-| 4 | `tr` | Turkish | Fullstack & React Native Developer | Mutlu Yıllar 2027! |
-| 5 | `az` | Azerbaijani | Fullstack & React Native Developer | Yeni iliniz mübarək! |
-| 6 | `uz` | Uzbek | Fullstack & React Native Developer | Yangi yilingiz bilan! |
-| 7 | `kk` | Kazakh | Fullstack & React Native Developer | Жаңа жылыңызбен! |
-| 8 | `ky` | Kyrgyz | Fullstack & React Native Developer | Жаңы жылыңыз менен! |
-| 9 | `de` | German | Fullstack & React Native Developer | Frohes neues Jahr 2027! |
-| 10 | `fr` | French | Fullstack & React Native Developer | Bonne année 2027 ! |
-| 11 | `es` | Spanish | Fullstack & React Native Developer | ¡Feliz Año Nuevo 2027! |
-| 12 | `it` | Italian | Fullstack & React Native Developer | Buon Anno 2027! |
-| 13 | `pt` | Portuguese | Fullstack & React Native Developer | Feliz Ano Novo 2027! |
-| 14 | `nl` | Dutch | Fullstack & React Native Developer | Gelukkig Nieuwjaar 2027! |
-| 15 | `pl` | Polish | Fullstack & React Native Developer | Szczęśliwego Nowego Roku 2027! |
-| 16 | `uk` | Ukrainian | Fullstack & React Native Developer | З Новим 2027 роком! |
-| 17 | `be` | Belarusian | Fullstack & React Native Developer | З Новым 2027 годам! |
-| 18 | `cs` | Czech | Fullstack & React Native Developer | Šťastný nový rok 2027! |
-| 19 | `sk` | Slovak | Fullstack & React Native Developer | Šťastný nový rok 2027! |
-| 20 | `ro` | Romanian | Fullstack & React Native Developer | La mulți ani 2027! |
-
-</details>
-
----
-
-## 🎯 2027 Roadmap
-
-- [ ] Ship production mobile releases with `React Native` & `Expo`
-- [ ] Expand open-source contributions & developer tooling
-- [ ] Push real-time `Three.js` & `Blender` web pipelines further
-
----
-
-## 💼 Freelance & Direct Channels
-
-Available for **MVPs, booking/commerce frontends, Supabase integrations, UI refactors, bug fixes, and open-source work**.
-
-- **Portfolio:** https://pp2561291-oss.github.io/alpy-portfolio-py/
-- **Email:** `pp2561291@gmail.com`
-- **Freelance Profile:** *(Add your Upwork / Fiverr / Freelancer URL once live)*
-
-<div align="center">
-
-<sub><b>Alparslan Myradow</b> · Mary, Turkmenistan · Built for clarity & speed</sub>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React%20Native-0B132B?style=flat-square&logo=react&logoColor=38bdf8)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-121212?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38bdf8)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-18181B?style=flat-square&logo=blender&logoColor=F5792A)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
+
+---
+
+## ⚡ Engineering DNA & Value Proposition
+
+I build software that works in the real world—not just in demos. My focus sits at the intersection of **clean frontend engineering**, **mobile-first UX**, **reliable data persistence**, and **pragmatic automation**.
+
+| Pillar | What I Deliver | How It Helps Clients & Teams |
+| :--- | :--- | :--- |
+| **Fullstack Web Apps** | React, TypeScript, Tailwind CSS, responsive layouts, multi-language (`i18n`) interfaces | Fast, maintainable products ready for real users and SEO/static hosting |
+| **Mobile Engineering** | React Native + Expo (`Expo Go` workflows), booking/commerce flows, clean component state | Consistent mobile experience without duplicating product logic |
+| **Data & Auth** | Supabase (Postgres, Auth, Realtime), SQLite local storage, structured schemas | Safe user sessions, order/queue tracking, and predictable persistence |
+| **Python Tooling** | Local servers, static site builders (`portfolio.py` -> `index.html`), repo automation | Reproducible local development with zero runtime surprises on static hosts |
+| **3D & Visual Systems** | Blender asset modeling, internal-architecture GDDs, Three.js scenes, SVG/marquee UI | Distinctive brand identity that stands out from generic templates |
+
+---
+
+## 🏗️ System Architecture & Delivery Pipeline
+
+```text
+[ Local Dev: E:\dev ]
+  ├── portfolio.py  ──(builds & serves)──▶  index.html (TK / EN / RU + SVG UI)
+  ├── Blender / 3D  ──(exports/specs)────▶  Interactive Web & GDD Prototypes
+  └── Git / CLI     ──(push main)────────▶  GitHub Actions / Pages / Vercel / Netlify
