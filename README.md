@@ -1,58 +1,71 @@
-<img src="assets/header.svg" width="100%">
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/pp2561291-oss"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="mailto:pp2561291@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+# Alparslan Myradow (`Alpy`)
+### Fullstack & Mobile Engineer · React Native · Python · 3D Web Systems
 
-<details open>
-<summary><b>About Me</b></summary>
+*Shipping clean web platforms, cross-platform mobile apps, database-backed workflows, and interactive 3D interfaces.*
 
-<img src="assets/about.svg" width="100%">
+[![Portfolio](https://img.shields.io/badge/Live%20Portfolio-GitHub%20Pages-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://pp2561291-oss.github.io/alpy-portfolio-py/)
+[![GitHub](https://img.shields.io/badge/GitHub-pp2561291--oss-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pp2561291-oss)
+[![Stack](https://img.shields.io/badge/Core-TS%20%7C%20React%20%7C%20RN%20%7C%20Python%20%7C%20Supabase-0f172a?style=for-the-badge)](#architecture--stack)
+[![i18n](https://img.shields.io/badge/i18n-TK%20%7C%20EN%20%7C%20RU%20%7C%20TR-1e293b?style=for-the-badge)](#multi-language-engineering)
 
-- **Name:** Alparslan Myradow
-- **Role:** Fullstack & React Native Developer
-- **Location:** Turkmenistan
-- **Languages:** English (Primary), Turkmen, Russian, Turkish
+</div>
+
+<br>
+
+## ⚡ Engineering Positioning
+
+- **Product & Systems Mindset:** End-to-end UI craft, predictable state, relational/cloud persistence, and pragmatic delivery.
+- **Multi-Surface Execution:** Web applications, Expo / React Native mobile builds, Python automation & builders, and browser 3D.
+- **Zero-Fluff Collaboration:** Clear milestones, reproducible commits, honest trade-offs, and fast iteration.
+
+---
+
+## 🧩 Architecture & Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `Python` · `HTML5` · `CSS3` |
+| **Frontend & Mobile** | `React` · `React Native` · `Expo (Expo Go)` · `Tailwind CSS` |
+| **Backend & Storage** | `Supabase` (Auth, Postgres, Realtime) · `SQLite` |
+| **3D & Graphics** | `Three.js` · `Blender` · `SVG` |
+| **Delivery & Tooling** | `Git` · `GitHub Actions` · `GitHub Pages` · `Vercel` · `Netlify` · `Windows CLI` |
+
+---
+
+## 🚀 Flagship Builds & Repositories
+
+| Project | Stack | Highlights | Link |
+| :--- | :--- | :--- | :--- |
+| **alpy-portfolio-py** | `Python` · `HTML/CSS/JS` · `i18n` | Local Python builder & server (`portfolio.py`) + static `index.html` with `TK / EN / RU` | [Live](https://pp2561291-oss.github.io/alpy-portfolio-py/) |
+| **Sohbet Barbers** | `TypeScript` · `Tailwind` | Service catalog, queue flow, and mobile-first booking UX | [GitHub](https://github.com/pp2561291-oss) |
+| **Ejegul Teachers** | `React` · `TypeScript` | Course schedules and instructor management for Beginner & Elementary cohorts | [GitHub](https://github.com/pp2561291-oss) |
+| **Nazar Market** | `React` · `TS` · `Supabase` | Admin inventory controls, order tracking, and QR entry flow | [GitHub](https://github.com/pp2561291-oss) |
+| **Virtual Chemistry Lab** | `Web Simulation` | Interactive formulas and reaction visualizer for classroom workflows | [GitHub](https://github.com/pp2561291-oss) |
+| **3D Robot Companion** | `Blender` · `Three.js` · `GDD` | Stylized robot modeling, internal-architecture specs, and interactive web scenes | [GitHub](https://github.com/pp2561291-oss) |
+
+<details>
+<summary><b>Visual Modules (assets/)</b></summary>
+
+- <img src="assets/projects.svg" width="100%" alt="Projects overview" />
+- <img src="assets/goals.svg" width="100%" alt="Goals overview" />
 
 </details>
 
-<details>
-<summary><b>Tech Stack</b></summary>
+---
 
-<img src="assets/stack.svg" width="100%">
+## 🌐 Multi-Language Engineering
 
-![stack](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,supabase,sqlite,threejs,blender,git,github,vscode&perline=7)
+Product copy, documentation, and technical communication across:
 
-</details>
-
-<details>
-<summary><b>Featured Projects</b></summary>
-
-<img src="assets/projects.svg" width="100%">
-
-- Car Sales App (React Native, TypeScript, SQLite)
-- Virtual Chemistry Lab
-- My AI Robot (C#)
-
-</details>
+`TK` Turkmen (Native) · `EN` English · `TR` Turkish · `RU` Russian
 
 <details>
-<summary><b>2027 Goals</b></summary>
-
-<img src="assets/goals.svg" width="100%">
-
-- [ ] Release a new mobile app
-- [ ] Contribute to open source
-- [ ] Level up Three.js
-
-</details>
-
-<details>
-<summary><b>50 Languages Support</b></summary>
+<summary><b>Extended Locale Matrix (50+ Languages)</b></summary>
 
 | # | Code | Language | Role | Greeting |
-|---:|:---:|---|---|---|
+|---:|:---:|:---|:---|:---|
 | 1 | `en` | English | Fullstack & React Native Developer | Happy New Year 2027! |
 | 2 | `tk` | Turkmen | Fullstack & React Native Developer | Täze ýylyňyz gutly bolsun! |
 | 3 | `ru` | Russian | Fullstack & React Native Developer | С Новым 2027 годом! |
@@ -73,39 +86,29 @@
 | 18 | `cs` | Czech | Fullstack & React Native Developer | Šťastný nový rok 2027! |
 | 19 | `sk` | Slovak | Fullstack & React Native Developer | Šťastný nový rok 2027! |
 | 20 | `ro` | Romanian | Fullstack & React Native Developer | La mulți ani 2027! |
-| 21 | `bg` | Bulgarian | Fullstack & React Native Developer | Честита Нова 2027 година! |
-| 22 | `sr` | Serbian | Fullstack & React Native Developer | Срећна Нова 2027. година! |
-| 23 | `hr` | Croatian | Fullstack & React Native Developer | Sretna Nova 2027.! |
-| 24 | `sl` | Slovenian | Fullstack & React Native Developer | Srečno novo leto 2027! |
-| 25 | `el` | Greek | Fullstack & React Native Developer | Καλή Χρονιά 2027! |
-| 26 | `hu` | Hungarian | Fullstack & React Native Developer | Boldog új évet 2027! |
-| 27 | `fi` | Finnish | Fullstack & React Native Developer | Hyvää uutta vuotta 2027! |
-| 28 | `sv` | Swedish | Fullstack & React Native Developer | Gott nytt år 2027! |
-| 29 | `no` | Norwegian | Fullstack & React Native Developer | Godt nytt år 2027! |
-| 30 | `da` | Danish | Fullstack & React Native Developer | Godt nytår 2027! |
-| 31 | `is` | Icelandic | Fullstack & React Native Developer | Gleðilegt nýtt ár 2027! |
-| 32 | `et` | Estonian | Fullstack & React Native Developer | Head uut aastat 2027! |
-| 33 | `lv` | Latvian | Fullstack & React Native Developer | Laimīgu Jauno 2027. gadu! |
-| 34 | `lt` | Lithuanian | Fullstack & React Native Developer | Laimingų 2027-ųjų metų! |
-| 35 | `ga` | Irish | Fullstack & React Native Developer | Athbhliain faoi mhaise 2027! |
-| 36 | `cy` | Welsh | Fullstack & React Native Developer | Blwyddyn Newydd Dda 2027! |
-| 37 | `ca` | Catalan | Fullstack & React Native Developer | Feliç Any Nou 2027! |
-| 38 | `eu` | Basque | Fullstack & React Native Developer | Urte berri on 2027! |
-| 39 | `gl` | Galician | Fullstack & React Native Developer | Feliz Ano Novo 2027! |
-| 40 | `ar` | Arabic | Fullstack & React Native Developer | عام 2027 سعيد! |
-| 41 | `fa` | Persian | Fullstack & React Native Developer | سال ۲۰۲۷ مبارک! |
-| 42 | `he` | Hebrew | Fullstack & React Native Developer | שנה טובה 2027! |
-| 43 | `hi` | Hindi | Fullstack & React Native Developer | नव वर्ष 2027 की शुभकामनाएं! |
-| 44 | `ur` | Urdu | Fullstack & React Native Developer | نیا سال 2027 مبارک ہو! |
-| 45 | `bn` | Bengali | Fullstack & React Native Developer | শুভ নববর্ষ ২০২৭! |
-| 46 | `ja` | Japanese | Fullstack & React Native Developer | あけましておめでとうございます 2027! |
-| 47 | `ko` | Korean | Fullstack & React Native Developer | 새해 복 많이 받으세요 2027! |
-| 48 | `zh` | Chinese | Fullstack & React Native Developer | 2027新年快乐！ |
-| 49 | `vi` | Vietnamese | Fullstack & React Native Developer | Chúc mừng năm mới 2027! |
-| 50 | `th` | Thai | Fullstack & React Native Developer | สวัสดีปีใหม่ 2027! |
 
 </details>
 
-## 🐍 New Year Snake
+---
 
-<img src="https://raw.githubusercontent.com/pp2561291-oss/pp2561291-oss/output/snake.svg" width="100%">
+## 🎯 2027 Roadmap
+
+- [ ] Ship production mobile releases with `React Native` & `Expo`
+- [ ] Expand open-source contributions & developer tooling
+- [ ] Push real-time `Three.js` & `Blender` web pipelines further
+
+---
+
+## 💼 Freelance & Direct Channels
+
+Available for **MVPs, booking/commerce frontends, Supabase integrations, UI refactors, bug fixes, and open-source work**.
+
+- **Portfolio:** https://pp2561291-oss.github.io/alpy-portfolio-py/
+- **Email:** `pp2561291@gmail.com`
+- **Freelance Profile:** *(Add your Upwork / Fiverr / Freelancer URL once live)*
+
+<div align="center">
+
+<sub><b>Alparslan Myradow</b> · Mary, Turkmenistan · Built for clarity & speed</sub>
+
+</div>
